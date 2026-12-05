@@ -155,6 +155,17 @@ Final editing, live-action and animation integration, and video assembly.
 
 
 
+Description:  
+
+Inspired by the famous web error "(404 Not Found)", the project addresses the issues of overthinking and decision paralysis among young people.
+
+The project draws inspiration from the concepts of "Escape Room" and the animated movie "Inside Out". The protagonist suffers from overthinking, where his mind represents the Escape Room, and his thoughts are embodied by 5 distinct characters, each with a unique way of thinking.
+
+Ultimately, their collective thoughts and insights lead to real-life applications that help manage and treat overthinking. These practical solutions serve as the "Password" to unlock the Escape Room door, allowing the protagonist to achieve mental clarity and confidently take his next step.
+
+
+
+
 Instructor : Ali Abdelrasoul 
 
 Drive link: 
